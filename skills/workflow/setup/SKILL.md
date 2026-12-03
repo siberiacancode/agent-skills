@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Configure feature documentation and ticket publishing for the current repository, keeping project-specific settings outside shared skills.
+description: Use when configuring the repository for the feature workflow.
 disable-model-invocation: true
 ---
 

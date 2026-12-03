@@ -1,6 +1,6 @@
 ---
 name: testcase-analyze
-description: Analyze existing and missing product test-case coverage without writing case files.
+description: Use when assessing product test-case coverage.
 disable-model-invocation: true
 ---
 

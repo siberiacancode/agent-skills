@@ -1,6 +1,6 @@
 ---
 name: unit-test-analyze
-description: Use when planning which unit-test coverage an implementation needs before writing or updating its tests.
+description: Use when deciding unit test coverage for an implementation.
 disable-model-invocation: true
 ---
 

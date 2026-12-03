@@ -1,6 +1,6 @@
 ---
 name: code-review
-description: Review code changes against the task, repository conventions, and applicable implementation rules. Report only evidenced, actionable findings without editing files.
+description: Use when reviewing code changes for defects and practical improvements.
 disable-model-invocation: true
 ---
 
@@ -10,28 +10,15 @@ disable-model-invocation: true
 > - `language`
 > - Relevant `testing`, `practices`, and `packages` skills when applicable
 
-## Process
+## Review
 
-### 1. Establish context
+Establish the review range from the supplied Git ref and target (`HEAD` by default), using their merge base. When invoked by `implementation` without refs, compare its staged and unstaged changes with the established starting state. Inspect the related task when available, surrounding code, tests, and applicable rules in `../implementation/rules/code/`. Establish the existing behavior and impact of the changes before assessing the diff; clarify an indeterminate review range.
 
-Read the task, referenced specification, documentation, test cases, repository instructions, and available implementation context. Inspect the working tree without modifying it. For a standalone review, use the supplied base Git ref and optional target (default `HEAD`), resolve both refs, and review the complete diff from their merge base. When invoked by `implementation` without refs, review its staged and unstaged changes against the starting state if that state can be established. Request missing information when the review range or task intent cannot be determined reliably; never guess or claim to have reviewed unidentifiable changes.
+Review behavior, regressions, and **Standards** (contracts, types, accessibility, states, styles, architecture, and project conventions). Trace each potential finding through the relevant code and evidence. Include confirmed defects, meaningful convention violations, and optional simplifications with a concrete benefit. Treat code smells as suggestions when the repository conventions permit them.
 
-### 2. Review the changes
+## Findings
 
-Read and apply [review analysis](rules/analysis.md). Trace each material change from its entry point through the relevant contracts, state, dependencies, error handling, UI, and tests. Read the applicable rules in `../implementation/rules/code/` before judging conventions: architecture, general conventions, naming, destructuring, and types as relevant; components, hooks, forms, state management, and mocks when changed. Apply testing and other shared rules only when relevant. A checklist item is not a finding by itself.
+Use `### Code Review · N findings`. Number findings continuously in descending severity order: 🔴 Critical, 🟠 Major, 🟡 Minor, 🔵 Suggestion. Give each finding a short bold title, an exact code location, and a direct explanation of the issue and its impact. Follow with **Repro** (concrete reproduction steps or a verifiable example) and **💡 Possible fix** (the smallest practical correction).
 
-### 3. Report findings
-
-Start with a concise summary of the reviewed range, task intent, and limitations. For Git refs, include the merge-base, target, and resolved hashes so the range is reproducible. Do not claim to have inspected changes or run checks that were unavailable.
-
-Group confirmed, actionable findings by severity (blocking, important, minor), omitting empty groups and duplicate root causes. Each finding needs a short title, exact file and line where possible, supporting evidence, practical consequence, and smallest safe fix. Link an applicable implementation rule when relevant; do not invent rule citations for behavioral defects. Use natural headings rather than fixed labels.
-
-If no actionable findings are confirmed, say so and identify the reviewed areas and limitations. Keep speculative questions separate from confirmed findings; never manufacture issues.
-
-This skill is read-only. The invoking `implementation` workflow owns any fixes and subsequent review iterations.
-
-## Review format
-
-Report findings in descending severity order: 🔴 Critical, 🟠 Major, 🟡 Minor. Number findings continuously and use the same structure for each: a bold title with severity, file location, concise explanation, and a recommendation prefixed with `> 💡`.
-
-Use `### Code Review · N findings` as the heading. If no issues are found, report `0 findings`. Do not include unverified issues or stylistic nitpicks.
+For precise, localized fixes, provide a ready-to-apply inline suggested change using the Git provider’s native suggestion format. Anchor it to the correct diff lines and verify that the replacement applies cleanly to the current source. Use prose or a code example when the fix spans files or cannot be expressed as a reliable inline suggestion.
+Write each finding as a short, standalone comment that a reviewer can verify. Include necessary review-range limitations briefly, and use `0 findings` when no issue is confirmed. Deliver drafts for human review; the invoking `implementation` workflow owns fixes and review iterations.

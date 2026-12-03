@@ -1,19 +1,21 @@
 ---
 name: refinement
-description: Turn materials in .ai/inputs/ and the codebase into a concise feature specification.
+description: Use when turning feature inputs into an agreed specification.
 disable-model-invocation: true
 ---
-
 # Refinement
 
 > Before starting, locate, read, and apply these skills:
 > - `language`
 > - `grilling`
 
-Read relevant materials in `.ai/inputs/`, explore the codebase, and account for existing conventions and agreed decisions. Use grilling to resolve meaningful gaps and contradictions. Check SEO, analytics, mocks, testing, design assets, responsiveness, themes, and interactions without inventing requirements.
+Read relevant materials in .ai/inputs/, including text, images, documents, and links. Explore the codebase and project conventions, and account for decisions already made in the conversation. Use grilling to resolve meaningful differences between inputs, agreed requirements, and existing implementation. Model unresolved decisions as a dependency tree. Ask the ready frontier in numbered rounds (`R1`, `R2`, etc.), keeping question numbers continuous. Recompute the frontier after each answer and finish when meaningful decisions are settled.
 
-During grilling, offer three viable options and allow a custom answer. Mark one as `💡 Recommended` when justified. Preserve grilling rounds, frontier, and numbering; do not invent alternatives or assume approval.
 
-Write a concise specification organized by cohesive feature parts rather than technical categories. Describe agreed behavior, appearance, interactions, and relevant constraints together. Use plain prose, tables for data contracts, and lists where useful. Avoid implementation walkthroughs and repeated requirements.
+Before drafting, investigate overlooked scope in SEO and analytics, mocks and development data, automated and manual testing, design assets, responsive layout, themes, and interactions. Use discovery to identify unresolved decisions for grilling, not as requirements to add on your own. Complete grilling before writing.
 
-Save to `.ai/features/NN-feature-name/spec.md`, using the next available two-digit number and a short kebab-case name, or update the existing specification. Report the path.
+Write a concise specification covering only the agreed scope. Organize requirements by cohesive feature parts, describing behavior, appearance, interactions, and relevant constraints together.
+
+Use plain prose for concrete behavior, tables for data contracts, and short lists where useful. Include essential architectural constraints without implementation walkthroughs. Ground the specification in supplied materials and decisions agreed during grilling.
+
+Save the result to .ai/features/NN-feature-name/spec.md, using the next available two-digit number from 01 and a descriptive kebab-case name, or update the existing specification for that feature. Report the path briefly.

@@ -1,6 +1,6 @@
 ---
 name: implementation
-description: Implement an approved task in an existing frontend codebase, satisfy applicable testing requirements, and review the resulting changes.
+description: Use when implementing an approved task in the codebase.
 disable-model-invocation: true
 ---
 

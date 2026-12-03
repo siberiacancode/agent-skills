@@ -1,6 +1,6 @@
 ---
 name: docs-init
-description: Initialize documentation for an entire project using the docs workflow.
+description: Use when initializing documentation for a project.
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: docs
-description: Plan and update project documentation for a feature, with user approval before changing files.
+description: Use when preparing documentation for a feature.
 disable-model-invocation: true
 ---
 
@@ -15,7 +15,7 @@ disable-model-invocation: true
 
 ### 1. Gather context
 
-Read the selected `.ai/features/NN-feature-name/spec.md`, relevant code, and existing documentation.
+Read the selected `.ai/features/NN-feature-name/spec.md`, relevant code, and existing documentation. 
 
 ### 2. Plan documentation
 
@@ -34,10 +34,10 @@ Strictly follow the applicable rules when deciding artifact coverage, paths, and
 
 ### 3. Review the plan
 
-Present only necessary file changes in compact tables grouped by artifact type, without headers. For each file, show its path, action, and purpose. For test-case files, replace the general description with a numbered list of proposed test-case names directly in the Content column. Base the list on confirmed requirements and existing coverage, without inventing scenarios or detailing steps, expectations, or metadata.
+Present proposed file changes grouped by artifact type in compact tables without headers. Show the path, create or update action, and brief purpose for each file. Include only needed artifacts.
 
-Ask for approval or free-form corrections, including additions, removals, or renames to the proposed test-case list. Do not write files before approval.
+Ask for approval or free-form corrections. Do not write files before approval.
 
 ### 4. Write documentation
 
-Create or update only approved files under `documentations/`, using the approved scenario list as the test-case scope and following the same rules. Preserve unrelated content. Ground the work in agreed requirements and verified code, return unresolved product decisions to refinement, and validate the results.
+Create or update only approved files under `documentations/`, following the same rules. Preserve unrelated content. Ground the work in agreed requirements and verified code, return unresolved product decisions to refinement, and validate the results.

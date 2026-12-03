@@ -1,6 +1,6 @@
 ---
 name: grill
-description: Start a standalone decision-making interview about a topic, idea, design, or attached reference without creating project artifacts.
+description: Use when exploring a decision or idea through guided questions.
 disable-model-invocation: true
 ---
 

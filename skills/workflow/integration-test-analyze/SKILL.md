@@ -1,6 +1,6 @@
 ---
 name: integration-test-analyze
-description: Use when planning integration coverage for a product flow and choosing whether each scenario belongs in a browser or component test.
+description: Use when deciding integration test coverage for a feature.
 disable-model-invocation: true
 ---
 
