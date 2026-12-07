@@ -12,5 +12,5 @@ Do not use object destructuring in application code. Access values through the o
 Exceptions:
 
 - Destructuring component props is allowed.
-- Destructure a custom hook's grouped return contract in a component, as described in the [hooks rule](implementation-code-hooks.md).
+- Destructure a custom hook's grouped return contract in a component, as described in the [hooks rule](coding-hooks.md).
 - Array destructuring is allowed when accessing positional values from an array is clearer than indexed access.

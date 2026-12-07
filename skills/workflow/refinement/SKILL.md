@@ -3,7 +3,6 @@ name: refinement
 description: Use when turning feature inputs into an agreed specification.
 disable-model-invocation: true
 ---
-
 # Refinement
 
 > Before starting, locate, read, and apply these skills:
@@ -13,7 +12,7 @@ disable-model-invocation: true
 Read relevant materials in .ai/inputs/, including text, images, documents, and links. Explore the codebase and project conventions, and account for decisions already made in the conversation. Use grilling to resolve meaningful differences between inputs, agreed requirements, and existing implementation. Model unresolved decisions as a dependency tree. Ask the ready frontier in numbered rounds (`R1`, `R2`, etc.), keeping question numbers continuous. Recompute the frontier after each answer and finish when meaningful decisions are settled.
 
 
-Before drafting, investigate overlooked scope in SEO and analytics, mocks and development data, automated and manual testing, design assets, responsive layout, themes, and interactions. Use discovery to identify unresolved decisions for grilling, not as requirements to add on your own. Complete grilling before writing.
+Before drafting, check for overlooked scope in SEO, analytics, mocks, testing, design assets, responsive layouts, and interactions. Use discovery to identify unresolved decisions for grilling, not as requirements to add on your own. Complete grilling before writing.
 
 Write a concise specification covering only the agreed scope. Organize requirements by cohesive feature parts, describing behavior, appearance, interactions, and relevant constraints together.
 

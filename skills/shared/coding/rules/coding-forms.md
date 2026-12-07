@@ -13,7 +13,7 @@ Use the libraries already standardized by the frontend:
 - `zod` defines runtime validation and the form value type;
 - `@hookform/resolvers/zod` connects the Zod schema through `zodResolver`.
 
-Do not introduce a second form or validation library for the same feature. Put form setup and submission flow in the component's feature hook; follow [hooks](implementation-code-hooks.md).
+Do not introduce a second form or validation library for the same feature. Put form setup and submission flow in the component's feature hook; follow [hooks](coding-hooks.md).
 
 ## Schema and value type
 

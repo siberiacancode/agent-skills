@@ -7,7 +7,7 @@ tags: frontend, React, components, props, TypeScript
 
 # Components
 
-Components primarily compose and render UI. Put cohesive business and feature logic in the component hook described by [hooks](implementation-code-hooks.md), while leaving simple render-only derivations in the component when that is clearer.
+Components primarily compose and render UI. Put cohesive business and feature logic in the component hook described by [hooks](coding-hooks.md), while leaving simple render-only derivations in the component when that is clearer.
 
 Reuse a hook's exported params when the component directly forwards that contract.
 

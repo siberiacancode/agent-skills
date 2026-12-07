@@ -8,6 +8,7 @@ disable-model-invocation: true
 
 > Before starting, locate, read, and apply these skills:
 > - `language`
+> - `coding`
 > - `testing`
 > - `documentation`
 > - Relevant `practices` and `packages` skills when applicable
@@ -20,12 +21,7 @@ Read the selected `.ai/features/NN-feature-name/tasks/N.md`, its feature specifi
 
 ### 2. Implement
 
-Implement the agreed technical concept as a complete, observable slice, not a file-by-file interpretation of the ticket. Read and apply the relevant code rules before editing:
-
-- [Architecture](rules/code/implementation-code-architecture.md) and [general conventions](rules/code/conventions.md) for all code work.
-- [Naming](rules/code/implementation-code-naming.md), [destructuring](rules/code/implementation-code-destructuring.md), and [types](rules/code/implementation-code-types.md) when touching their respective concerns.
-- [Components](rules/code/implementation-code-components.md) for React components and [hooks](rules/code/implementation-code-hooks.md) for feature logic or hooks.
-- [Forms](rules/code/implementation-code-forms.md) for form behavior, [state management](rules/code/implementation-code-state-management.md) for state ownership, and [mocks](rules/code/implementation-code-mock.md) for mock API behavior.
+Implement the agreed technical concept as a complete, observable slice, not a file-by-file interpretation of the ticket. Apply the relevant `coding` rules before editing.
 
 Follow established repository conventions and relevant package-specific rules without introducing unrelated refactors, speculative abstractions, or unnecessary files. Keep generated code under its existing owner.
 

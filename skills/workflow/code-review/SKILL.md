@@ -8,10 +8,12 @@ disable-model-invocation: true
 
 > Before starting, locate, read, and apply these skills:
 > - `language`
+> - `coding`
+> - Relevant `testing`, `practices`, and `packages` skills when applicable
 
 ## Review
 
-Establish the review range from the supplied Git ref and target (`HEAD` by default), using their merge base. When invoked by `implementation` without refs, compare its staged and unstaged changes with the established starting state. Inspect the related task when available, surrounding code, tests, and applicable rules in `../implementation/rules/code/`. Establish the existing behavior and impact of the changes before assessing the diff; clarify an indeterminate review range.
+Establish the review range from the supplied Git ref and target (`HEAD` by default), using their merge base. When invoked by `implementation` without refs, compare its staged and unstaged changes with the established starting state. Inspect the related task when available, surrounding code, tests, and applicable `coding` rules. Establish the existing behavior and impact of the changes before assessing the diff; clarify an indeterminate review range.
 
 Review behavior, regressions, and **Standards** (contracts, types, accessibility, states, styles, architecture, and project conventions). Trace each potential finding through the relevant code and evidence. Include confirmed defects, meaningful convention violations, and optional simplifications with a concrete benefit. Treat code smells as suggestions when the repository conventions permit them.
 
@@ -23,4 +25,4 @@ Write the comment itself as a short, natural remark to a teammate looking at the
 
 For precise, localized fixes, provide a ready-to-apply inline suggested change using the Git provider’s native suggestion format. Anchor it to the correct diff lines and verify that the replacement applies cleanly to the current source. Use prose or a code example when the fix spans files or cannot be expressed as a reliable inline suggestion.
 
-Write each finding as a short, standalone comment that a reviewer can verify. Report review limitations briefly and use `0 findings` when no issues are confirmed. Return findings for review without modifying code or publishing comments.
+Include necessary review-range limitations briefly, and use `0 findings` when no issue is confirmed. Deliver drafts for human review; the invoking `implementation` workflow owns fixes and review iterations.
