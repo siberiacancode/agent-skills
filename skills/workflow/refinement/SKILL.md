@@ -3,6 +3,7 @@ name: refinement
 description: Use when turning feature inputs into an agreed specification.
 disable-model-invocation: true
 ---
+
 # Refinement
 
 > Before starting, locate, read, and apply these skills:

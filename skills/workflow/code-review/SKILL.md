@@ -8,7 +8,6 @@ disable-model-invocation: true
 
 > Before starting, locate, read, and apply these skills:
 > - `language`
-> - Relevant `testing`, `practices`, and `packages` skills when applicable
 
 ## Review
 
@@ -18,7 +17,10 @@ Review behavior, regressions, and **Standards** (contracts, types, accessibility
 
 ## Findings
 
-Use `### Code Review · N findings`. Number findings continuously in descending severity order: 🔴 Critical, 🟠 Major, 🟡 Minor, 🔵 Suggestion. Give each finding a short bold title, an exact code location, and a direct explanation of the issue and its impact. Follow with **Repro** (concrete reproduction steps or a verifiable example) and **💡 Possible fix** (the smallest practical correction).
+Use `### Code Review · N findings`. Number findings continuously in descending severity order: 🔴 Critical, 🟠 Major, 🟡 Minor, 🔵 Suggestion. Give each finding a short title and exact code location for the review report.
+
+Write the comment itself as a short, natural remark to a teammate looking at the same diff line. Lead with the issue and its practical impact. State confirmed defects directly, ask focused questions about uncertain choices, and phrase optional improvements as suggestions. Include **Repro** or **💡 Possible fix** when they clarify a non-obvious issue or help act on it, without turning every comment into a template.
 
 For precise, localized fixes, provide a ready-to-apply inline suggested change using the Git provider’s native suggestion format. Anchor it to the correct diff lines and verify that the replacement applies cleanly to the current source. Use prose or a code example when the fix spans files or cannot be expressed as a reliable inline suggestion.
-Write each finding as a short, standalone comment that a reviewer can verify. Include necessary review-range limitations briefly, and use `0 findings` when no issue is confirmed. Deliver drafts for human review; the invoking `implementation` workflow owns fixes and review iterations.
+
+Write each finding as a short, standalone comment that a reviewer can verify. Report review limitations briefly and use `0 findings` when no issues are confirmed. Return findings for review without modifying code or publishing comments.
