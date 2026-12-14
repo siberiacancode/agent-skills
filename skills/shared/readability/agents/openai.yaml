@@ -1,0 +1,3 @@
+interface:
+  display_name: "Readability"
+  short_description: "Review how easy the code is to understand"

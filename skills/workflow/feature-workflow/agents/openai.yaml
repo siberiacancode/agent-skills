@@ -1,0 +1,3 @@
+interface:
+  display_name: "Feature Workflow"
+  short_description: "Coordinate feature work, independent reviews and fixes"

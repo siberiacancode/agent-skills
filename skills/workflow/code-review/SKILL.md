@@ -1,28 +1,35 @@
 ---
 name: code-review
-description: Use when reviewing code changes for defects and practical improvements.
-disable-model-invocation: true
+description: Review code changes for bugs and meaningful simplifications.
 ---
 
-# Code Review
+Confirm the requested diff and intended behavior. Stop if the diff is empty.
 
-> Before starting, locate, read, and apply these skills:
-> - `language`
-> - `coding`
-> - Relevant `testing`, `practices`, and `packages` skills when applicable
+For a pull request, read its description and use its actual base and head.
+For a branch, compare from the merge base with the specified or default branch.
+For commits, inspect the requested commit or range. Respect staged or unstaged
+scope. All local edits include both plus untracked files.
 
-## Review
+Start two reviewers in parallel, each with a fresh context. Give both the same
+requirements and full diff. Each reads every changed file and follows callers.
+They work read-only, without further delegation, and return all verified
+findings with locations, consequences and concrete fixes.
 
-Establish the review range from the supplied Git ref and target (`HEAD` by default), using their merge base. When invoked by `implementation` without refs, compare its staged and unstaged changes with the established starting state. Inspect the related task when available, surrounding code, tests, and applicable `coding` rules. Establish the existing behavior and impact of the changes before assessing the diff; clarify an indeterminate review range.
+The correctness reviewer checks for missing requirements and traces failures
+introduced or exposed by the change. Show the trigger, expected result and
+actual behavior. Consider ordering, retries and partial failures.
 
-Review behavior, regressions, and **Standards** (contracts, types, accessibility, states, styles, architecture, and project conventions). Trace each potential finding through the relevant code and evidence. Include confirmed defects, meaningful convention violations, and optional simplifications with a concrete benefit. Treat code smells as suggestions when the repository conventions permit them.
+Have the second reviewer use `$readability`. Look for simplifications
+that remove complexity without moving it elsewhere. Leave formatting to tools.
 
-## Findings
+Wait for both reports. Merge findings by root cause and verify uncertain claims.
+When coordinating a feature, pass both full reports back to the workflow.
 
-Use `### Code Review · N findings`. Number findings continuously in descending severity order: 🔴 Critical, 🟠 Major, 🟡 Minor, 🔵 Suggestion. Give each finding a short title and exact code location for the review report.
+For a standalone review, lead with the verdict. Use `$explain` to show
+the practical impact and fix to someone without the diff open.
+Flag rare scenarios. Mention missing checks only if they affect the verdict.
 
-Write the comment itself as a short, natural remark to a teammate looking at the same diff line. Lead with the issue and its practical impact. State confirmed defects directly, ask focused questions about uncertain choices, and phrase optional improvements as suggestions. Include **Repro** or **💡 Possible fix** when they clarify a non-obvious issue or help act on it, without turning every comment into a template.
-
-For precise, localized fixes, provide a ready-to-apply inline suggested change using the Git provider’s native suggestion format. Anchor it to the correct diff lines and verify that the replacement applies cleanly to the current source. Use prose or a code example when the fix spans files or cannot be expressed as a reliable inline suggestion.
-
-Include necessary review-range limitations briefly, and use `0 findings` when no issue is confirmed. Deliver drafts for human review; the invoking `implementation` workflow owns fixes and review iterations.
+Group findings into bugs and simplifications in the user's language.
+Unless asked for everything, show up to three bugs and two simplifications
+by impact. Fill spare slots from either group and say how many remain.
+If neither reviewer found an issue, say so.

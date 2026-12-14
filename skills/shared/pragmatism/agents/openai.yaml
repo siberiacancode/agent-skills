@@ -1,0 +1,3 @@
+interface:
+  display_name: "Pragmatism"
+  short_description: "Check whether complexity is justified"
