@@ -1,0 +1,3 @@
+interface:
+  display_name: "Code Review"
+  short_description: "Review changes for real bugs and meaningful simplifications"
