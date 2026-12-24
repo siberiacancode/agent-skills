@@ -2,14 +2,13 @@
 name: code-review
 description: Use when reviewing code changes for defects and practical improvements.
 disable-model-invocation: true
+
+skills: [language, coding]
 ---
 
 # Code Review
 
-> Before starting, locate, read, and apply these skills:
-> - `language`
-> - `coding`
-> - Relevant `testing`, `practices`, and `packages` skills when applicable
+Apply relevant `practices` and `packages` skills when applicable.
 
 ## Review
 

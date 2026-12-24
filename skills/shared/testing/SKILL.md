@@ -7,7 +7,6 @@ description: Shared rules for test cases, unit tests, and integration tests.
 
 Read and apply the relevant rules before working:
 
-- `rules/overview.md`
 - `rules/integration-test-analyze.md`
 - `rules/integration-test-browser.md`
 - `rules/integration-test-component.md`

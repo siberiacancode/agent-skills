@@ -2,12 +2,11 @@
 name: setup
 description: Use when configuring the repository for the feature workflow.
 disable-model-invocation: true
+
+skills: [language]
 ---
 
 # Setup
-
-> Before starting, locate, read, and apply these skills:
-> - `language`
 
 Inspect the repository, its Git remote, agent instructions, and existing `ai/` conventions. Propose the project-specific ticket workflow, including the target repository or tracker, whether publishing is enabled, and where ZIP artifacts should be stored. Prefer the repository's established conventions and ask only about decisions that cannot be inferred. Present the proposed settings for approval before saving them.
 

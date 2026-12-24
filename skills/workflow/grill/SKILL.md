@@ -2,13 +2,11 @@
 name: grill
 description: Use when exploring a decision or idea through guided questions.
 disable-model-invocation: true
+
+skills: [language, grilling]
 ---
 
 # Grill
-
-> Before starting, locate, read, and apply these skills:
-> - `language`
-> - `grilling`
 
 Use the user's request, prior conversation, and supplied materials as the starting context. If no topic is available, ask what to discuss. Investigate relevant facts, then conduct the interview using the rounds and question format defined by `shared/grilling`.
 

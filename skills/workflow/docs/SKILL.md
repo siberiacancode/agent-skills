@@ -2,14 +2,11 @@
 name: docs
 description: Use when preparing documentation for a feature.
 disable-model-invocation: true
+
+skills: [language, documentation, testing]
 ---
 
 # Docs
-
-> Before starting, locate, read, and apply these skills:
-> - `language`
-> - `documentation`
-> - `testing`
 
 ## Process
 

@@ -2,13 +2,11 @@
 name: refinement
 description: Refine a task into a high-level picture of how the project will change.
 disable-model-invocation: true
+
+skills: [language, grilling]
 ---
 
 # Refinement
-
-> Before starting, locate, read, and apply these skills:
-> - `language`
-> - `grilling`
 
 Refinement produces a high-level picture of how the project will change: why it is needed, what we roughly want, and how it works as a whole — not a detailed specification. Questions and the document stay at that level.
 

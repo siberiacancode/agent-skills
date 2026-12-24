@@ -2,12 +2,11 @@
 name: mr-explain
 description: Use when a code change needs author-side explanations for reviewers.
 disable-model-invocation: true
+
+skills: [language]
 ---
 
 # MR Explain
-
-> Before starting, locate, read, and apply these skills:
-> - `language`
 
 Inspect the MR/PR diff, relevant task, and surrounding code. Identify decisions whose motivation or trade-offs are not clear from the change itself. Use the diff to establish what changed and the task to establish why; distinguish confirmed intent from inference.
 

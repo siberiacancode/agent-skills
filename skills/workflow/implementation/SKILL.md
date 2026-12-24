@@ -2,16 +2,13 @@
 name: implementation
 description: Use when implementing an approved task in the codebase.
 disable-model-invocation: true
+
+skills: [language, coding, testing, documentation]
 ---
 
 # Implementation
 
-> Before starting, locate, read, and apply these skills:
-> - `language`
-> - `coding`
-> - `testing`
-> - `documentation`
-> - Relevant `practices` and `packages` skills when applicable
+Apply relevant `practices` and `packages` skills when applicable.
 
 ## Process
 

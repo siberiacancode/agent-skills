@@ -2,12 +2,11 @@
 name: mr
 description: Use when preparing and creating a merge request or pull request.
 disable-model-invocation: true
+
+skills: [language]
 ---
 
 # MR
-
-> Before starting, locate, read, and apply these skills:
-> - `language`
 
 ## Prepare
 
